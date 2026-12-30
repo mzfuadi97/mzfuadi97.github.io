@@ -1,0 +1,155 @@
+EKSTRAKSI RESUME - MUHAMMAD ZAKI FUADI
+============================================================
+
+[1] DATA PRIBADI
+------------------------------------------------------------
+Nama        : Muhammad Zaki Fuadi
+Telepon     : 085348932285
+Email       : mzfuadi@gmail.com
+LinkedIn    : https://www.linkedin.com/in/mzfuadi97/
+Portofolio  : https://bit.ly/Portofolio-Zaki-v2
+Domisili    : Banjarmasin, Kalimantan Selatan
+
+
+[2] RINGKASAN PROFIL
+------------------------------------------------------------
+Posisi      : Data Analyst / System Analyst
+Pengalaman  : 4 tahun (pengolahan data, pelaporan, optimasi sistem)
+Status      : Tertulis "saat ini bekerja sebagai System Analyst"
+
+
+[3] KEAHLIAN TEKNIS
+------------------------------------------------------------
+Bahasa/Query     : SQL, Python, PHP, HTML/CSS
+Big Data/ETL     : Spark, KNIME, Airflow, Kafka, dbt, Pentaho
+BI/Visualisasi   : Power BI (DAX), Looker, Streamlit, Spreadsheet
+Cloud            : BigQuery (GCP), AWS
+Otomasi/Scraping : n8n, UiPath, Selenium
+Data Science     : Machine learning, NLP, RapidMiner, collaborative filtering
+Lainnya          : SQL Server, CKAN, GIS, LinxR
+
+
+[4] PENGALAMAN KERJA
+------------------------------------------------------------
+4.1  Fullstack Web Developer
+     PT. Mitra Megah Profitamas, Banjarmasin | Apr 2025 - Jul 2026
+     - Menggabungkan 10 portal internal menjadi 1 platform mobile-friendly
+       (461 pengguna aktif, 14 cabang)
+     - Waktu respons modul berat: 5-8 detik menjadi sekitar 0,5 detik
+     - Membangun sistem monitoring aset IT lintas tim
+     - Stok kendaraan real-time antar cabang: menghapus laporan manual
+       (25-30 menit) dan berkontribusi pada kenaikan penjualan 5%
+     - Bulk approval untuk Supervisor dan C-level (sebelumnya 1 menit/item)
+
+4.2  IT Support
+     PT. Mitra Megah Profitamas, Banjarmasin | Jul 2025 - Jul 2026
+     - Troubleshooting hardware dan software
+     - Eskalasi masalah ke Suzuki melalui sistem ticketing
+
+4.3  Data Scraper (Freelance)
+     PT Spesial Iswara Medika | Sep 2024 - Okt 2025
+     - Scraping data publikasi medis dan menyusunnya menjadi data mentah
+     - Ekstraksi topik dan abstrak, clustering topik dengan ML/NLP
+     - Scraping media sosial, rating, dan komentar untuk analisis pemasaran
+
+4.4  Data Logistik
+     LokaDataID, Jakarta | Jun 2024 - Nov 2024
+     - Query dan scraping data logistik
+     - Data cleaning, transformasi, dan integrasi
+     - Mengelola metadata dengan CKAN
+     - Laporan rutin dan ad-hoc
+
+4.5  Internship Data Analyst
+     ICE Indonesia, BSD | Mar 2024 - Jun 2024
+     - Analisis data work order dan tagihan utilitas
+     - Solusi berbasis data untuk departemen engineering
+
+4.6  Data Scientist (Project-based)
+     Dibimbing | Bukit Vista | Mei 2023 - Jul 2023
+     - Klasifikasi katarak/non-katarak dan feature engineering
+     - Data cleaning, manipulasi, dan perbandingan akurasi model
+     - Proyek akhir: sistem rekomendasi hotel (collaborative filtering,
+       scraping GMaps dan bukit-vista.com)
+
+4.7  PIC Data Analyst (Kontrak)
+     PT. Trio Motor, Banjarmasin | Jan 2022 - Sep 2022
+     - Analisis big data sales, unit entry, parts, dan customer care
+       (SQL Server, Spreadsheet, Power BI)
+     - Pengembangan data warehouse
+     - Proyek: RFM funneling, buying cycle, migration path, service cycle,
+       coverage area, hotline order, leads dan complaint monitoring,
+       analisis brand
+
+4.8  Supervisor CS Measurement (Kontrak)
+     PT. Trio Motor, Banjarmasin | Okt 2021 - Sep 2022
+     - Monitoring survei kepuasan pelanggan dan tindakan korektif
+     - Call survey, mystery shopping, siklus PDCA
+     - KPI customer care naik dari 85,70% ke 87,40% (semester 1 2022)
+
+4.9  GIS Analyst (Project-based)
+     Badan Pusat Statistik, Banjarmasin | Jun 2020 - Jun 2021
+     - Pengumpulan, analisis, dan visualisasi data geospasial
+     - Memetakan 12 area, 105 RT, 70.000 rumah, 40% lebih cepat dari tenggat
+
+4.10 Mitra Administrasi Sensus Penduduk 2020 (Kontrak)
+     Badan Pusat Statistik, Banjarmasin | Feb 2020 - Mei 2020
+     - Administrasi sensus dan koordinasi dengan instansi daerah
+     - Pengelolaan surat, berkas pengadaan, dan arsip
+
+4.11 Internship Data Analyst
+     PT. Geotama Energi, Sleman | Okt 2017 - Jan 2018
+     - Pre-processing data dan klasifikasi
+     - Perhitungan water saturation dan clay content dengan FIS
+     - Akurasi model naik 3% dibanding model perusahaan
+
+
+[5] PENDIDIKAN FORMAL
+------------------------------------------------------------
+S1 Matematika, Universitas Negeri Yogyakarta | Sep 2015 - Agu 2019
+Skripsi    : Value of Estimation The Operational Risks With Bayesian Method
+Penelitian : Loss Distribution Approach for Company Operational Risk Analysis
+Kegiatan   : - Hibah PKM-KC 2015: HOSWARD (Hot Steam Wardrobe)
+             - LKTIM Universitas Negeri Makassar 2016
+             - Finalis FIGMA 2018: aplikasi penghitung volume ruang
+
+
+[6] PELATIHAN DAN SERTIFIKASI
+------------------------------------------------------------
+6.1 DQLab | Jan 2024 - Mar 2024
+    Data analyst: Pentaho, LinxR, Streamlit
+    Proyek: - Prediksi harga tanah/rumah/apartemen (Lamudi.com)
+            - "Tingginya Kasus Penyakit Gigi dan Mulut di Hawa Barat"
+6.2 Inco Academy | Feb 2024 - Mar 2024
+    Green Digital Skill (Carbon Accounting & AI)
+    Capstone: otomasi pengurangan jejak karbon email
+6.3 LSP Informatika, Yogyakarta | Jul 2023
+    Sertifikasi data science (RapidMiner)
+6.4 IYKRA, Jakarta | Nov 2022 - Feb 2023
+    DataFellowship (Data Engineering)
+    Proyek: Banking Marketing (RFM, Lambda Architecture, dashboard)
+
+
+[7] PENGALAMAN ORGANISASI
+------------------------------------------------------------
+7.1 Kepala Divisi Kesejahteraan dan Advokasi
+    Himpunan Mahasiswa Matematika UNY | Jan 2017 - Des 2017
+    - Memimpin program kesejahteraan dan advokasi serta pelaporannya
+7.2 Staf Kesravo
+    HIMATIKA UNY | Jan 2016 - Des 2016
+    - Advokasi mahasiswa, koordinasi bantuan dana dan beasiswa
+    - Ketua acara Job Orientation Talk
+
+
+[8] PROYEK DAN LAINNYA
+------------------------------------------------------------
+2024 : DQLab TETRIS#4
+2024 : Rakamin - Business Intelligence Analyst, Bank Muamalat
+2024 : Rakamin - Data Engineer, BTPN Syariah
+2023 : Rakamin - Data Scientist, IDX-Partners
+2023 : Cygnus Bite - Data Analyst
+2023 : Rakamin - Data Scientist, Home Credit Indonesia
+2023 : Rakamin - Big Data Analytics, Kimia Farma
+2023 : Rakamin - Data Engineer, ID/X Partners
+2023 : Rakamin - Data Engineer, Kalbe Nutritionals
+2023 : Dibimbing.id - Data Scientist, Bukit Vista
+2022 : Modules Taken, PT. Trio Motor

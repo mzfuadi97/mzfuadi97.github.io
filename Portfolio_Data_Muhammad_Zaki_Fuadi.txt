@@ -1,0 +1,472 @@
+HALAMAN 1
+
+PORTFOLIO Data Analyst | Data Engineer | Data Scientist | Data Scraping
+|Automation | Web Dev Muhammad Zaki Fuadi mzfuadi97.github.io Website
+Portofolio
+
+======================================================================
+
+HALAMAN 2
+
+Proyek ini adalah sistem monitoring review Google Maps berbasis Python
+(Flask dan Playwright) dengan basis data MariaDB untuk memantau suara
+pelanggan di banyak lokasi. Sistem ini mengumpulkan review secara
+bertahap tanpa duplikasi, lalu menganalisis sentimen dan topiknya
+menggunakan LLM dengan kamus Bahasa Indonesia sebagai cadangan.
+Dashboard menyajikan tren rating, keluhan dan pujian utama, peta
+wilayah, perbandingan antar lokasi, serta ekspor CSV. Peringatan
+otomatis untuk review negatif dan halaman validasi sentimen membantu
+tindak lanjut yang cepat sekaligus menjaga kualitas hasil analisis.
+“Dashboard Monitoring Kualitas Layanan Antar Lokasi: Integrasi Review
+Google Maps dengan Analisis Sentimen LLM” Year : 2026 Sub : Data
+Automation Dashboard Overview (Carrousel) Alrert Review Overview Review
+Monitoring Overview Mapping & Tren Rating Link: Dahsboard Work
+Environment and Tools Flask Playwright MariaDB Python LLM API
+
+======================================================================
+
+HALAMAN 3
+
+PowerBI & DAX Query Proyek ini adalah dashboard Power BI untuk
+menganalisis ekspor batubara Indonesia, dengan data yang diambil melalui
+API UN Comtrade dan dibersihkan menggunakan DAX. Isinya mencakup
+ringkasan nilai, volume, dan harga ekspor, pasar tujuan utama,
+perbandingan dengan harga acuan Australia, serta validasi silang dengan
+data impor negara pembeli. Salah satu temuan utamanya, nilai ekspor 2025
+sebesar US$24,48 miliar turun 19,7% dibanding 2024, terutama karena
+penurunan harga per ton. “Dashboard Analisis Ekspor Batubara Indonesia
+2016–2026: Integrasi API UN Comtrade dengan Power BI” Year : 2026 Sub :
+Data Analyst Work Environment and Tools Dashboard Ekspor (Coal & Alloy)
+Market Target & Area Focus Pricing & Actual Value Validation & Data
+Quality Link: Dahsboard
+
+======================================================================
+
+HALAMAN 4
+
+Jinja2 Cloudfare Apify Sistem Analisis Formasi CPNS 2026 dan Estimasi
+Tingkat Kompetisi Proyek ini adalah dashboard untuk menemukan formasi
+CPNS 2026 sesuai jurusan dan domisili serta memperkirakan tingkat
+persaingannya. Isinya mencakup pengumpulan data formasi SSCASN, berita,
+dan media sosial melalui web scraping, ekstraksi data pelamar BKN dengan
+OCR, serta dashboard interaktif berbasis Flask untuk analisis
+kompetitor. Ada juga Competition Index sebagai estimasi kompetisi dari
+irisan kualifikasi, kuota alternatif, dan kelangkaan formasi. “Sistem
+Pemetaan Formasi CPNS 2026: Integrasi Data Multi- Sumber untuk Dashboard
+Interaktif” Year : 2026 Sub : Data Pipeline Work Environment and Tools
+Python Dashboard Overview Grafik Formasi dan Pelamar Analisa Pesaing
+pada sebuah Formasi Berita Instansi (Up-to-Date) Link: Dahsboard
+Tailwind
+
+======================================================================
+
+HALAMAN 5
+
+Grafana Airflow Docker Sistem peramalan PDRB ADHK Kalimantan Selatan dan
+monitoring performa model Projek ini adalah sistem peramalan
+(forecasting) dan monitoring PDRB ADHK Kalimantan Selatan berbasis
+machine learning. Isinya mencakup pipeline data Apache Airflow,
+dashboard Streamlit untuk prediksi/monitoring, serta scraping data
+ekonomi (harga pangan, inflasi, berita) ke database. Ada juga integrasi
+Prometheus-Grafana untuk monitoring performa model. “Sistem Otomatisasi
+Data Ekonomi Kalimantan: Pipeline Terjadwal untuk Dashboard Real-Time”
+Year : 2026 Sub : Data Pipeline Work Environment and Tools Python
+Dashboard Overview Proyeksi PDRB Perhitungan PDRB ADHK (YoY - MoM - QoQ)
+Monitoring Model PDRB melalui Grafana Link: Dahsboard
+
+======================================================================
+
+HALAMAN 6
+
+QGIS Pemetaan Sebaran Asap dan Titik Panas Karhutla Kalimantan Analisis
+geospasial 20 hari data karhutla Kalimantan menggunakan QGIS dan Python,
+menggabungkan data atmosfer CAMS (ECMWF) dan hotspot SiPongi. Menemukan
+13.449 titik panas dengan tren naik 57% di akhir periode,
+divisualisasikan dalam peta statis dan animasi time- series lengkap
+dengan analisis keterbatasan data. “Visualisasi Geospasial Kabut Asap
+Karhutla: Analisis Karhutla Kalimantan, September 2026” Year : 2026 Sub
+: Data Viz Work Environment and Tools Python Layout peta Persebaran
+hotspot dan asap 1 - 20 September 2026
+
+======================================================================
+
+HALAMAN 7
+
+MySQL React Memigrasikan arsitektur sistem dari PHP Native ke REST API
+berbasis Golang dan React untuk mengatasi masalah pemuatan dashboard
+yang lambat. Dengan menerapkan eksekusi query secara paralel
+(Goroutines) serta optimasi database, waktu loading berhasil dipangkas
+signifikan dari 11 detik menjadi 0,4 detik. Hasilnya, struktur kode kini
+jauh lebih modular, mudah dipelihara, serta mempermudah proses
+deployment melalui single static binary. “Migrasi PHP ke Golang: Pangkas
+Loading Dashboard dari 11 s ke 0,4 s Year : 2026 Sub : Web Dev Work
+Environment and Tools Go Dashboard Preview Purchasing menu view
+Purchasing summary (dashboard)
+
+======================================================================
+
+HALAMAN 8
+
+HTML Excel Gemini AI ( Flash 2.5) Data kecelakaan kerja tambang selama
+ini diolah manual dari Excel, membuat pola risiko sulit terlihat dan
+lambat dianalisis. Dashboard ini mengotomatiskan perhitungan KPI (LTIFR,
+ISR), visualisasi tren, dan analisis korelasi hanya dengan mengimpor
+file Excel. dashboard terintegrasi dengan AI (Gemini Flash) yang secara
+otomatis menyusun ringkasan temuan dan rekomendasi dalam kerangka PDCA
+(Plan-Do- Check-Act), sehingga tim HSE bisa langsung bertindak tanpa
+perlu menganalisis data mentah sendiri. “HSE Insight : Dashboard
+Analitik & AI untuk Keselamatan Kerja Tambang” Year : 2026 Sub :
+Automation Data Work Environment and Tools Python Dashboard Preview
+Trend Chart Intepretasi & PDCA Cycle Hasil Generate Form dari informasi
+detail Link: Dahsboard Netlify (Hosting) Vercel (Hosting Model)
+
+======================================================================
+
+HALAMAN 9
+
+Neo4J Appify Hashtag #lanjutkanMBG viral dengan ratusan akun ikut
+mempromosikan dalam waktu singkat — organik atau terkoordinasi? Jumlah
+postingan saja tidak cukup untuk menjawabnya. Analisis graf berbasis
+data: follow-network (NetworkX), pola waktu posting, kemiripan teks, dan
+tanggal pembuatan akun — divalidasi lebih lanjut dengan Neo4j. Lima
+sinyal independen mengubah kecurigaan jadi bukti kuantitatif.
+“Membongkar Jaringan Buzzer: Analisis Graf & Network Science pada
+Kampanye #lanjutkanMBG” Year : 2026 Sub : Data Analyst Work Environment
+and Tools Python Neo4j Preview Distribusi skor kecurigaan Titik Pusat
+Jaringan: Ego-Network Akun Tersentral Eksplorasi visual Neo4J Link:
+Github
+
+======================================================================
+
+HALAMAN 10
+
+Google AI Studio Next.JS Berawal dari keresahan mengisi form biodata
+berlembar-lembar secara berulang saat melamar kerja. Web app ini
+memungkinkan kandidat mengisi biodata cukup sekali untuk pengisian form
+otomatis, sekaligus menyediakan analisis kecocokan resume ATS. Platform
+ini juga menyajikan ringkasan candidate profiling secara instan untuk
+membantu HR mengevaluasi kesesuaian pelamar dengan lebih cepat. “CAREER
+AI : Platform berbasis AI untuk pengisian dokumen lamaran otomatis dan
+analisis ATS kandidat” Year : 2026 Sub : Web Dev Work Environment and
+Tools Firebase Landing Page HR Dashboard Summary ATS - Compare Test
+Psikotest Preview Link: Google AI Studio
+
+======================================================================
+
+HALAMAN 11
+
+HTML MySQL CSS Web-based penyimpan dan pencadang data berbasis server
+internal (private cloud) yang hadir sebagai alternatif penyimpanan awan
+publik untuk memodernisasi tata kelola dokumen perusahaan. Salah satunya
+membebaskan ruang kerja tim IT dari tumpukan berkas fisik dan
+pencadangan berbasis disc (CD/DVD) melalui sistem otomatisasi digital
+yang aman. Selain itu, Apps I-Share mempermudah kolaborasi antar-divisi
+secara real-time melalui pembagian ruang kerja khusus (workspace) dan
+pengaturan hak akses terpusat “I-Share: Kolaborasi Tanpa Batas, Bebaskan
+Ruangan, Amankan Data di Server Sendiri.” Year : 2026 Sub : Web Dev Work
+Environment and Tools PHP Login Page View Page Welcome Page Upload Modal
+
+======================================================================
+
+HALAMAN 12
+
+HTML MySQL CSS IT Asset Monitoring hadir sebagai solusi pemantauan
+seluruh perangkat IT perusahaan secara real-time dan terpusat. Sistem
+ini mengamankan data penting perusahaan secara penuh karena dikelola
+mandiri di server sendiri (on-premise). Dengan otomatisasi pelacakan
+aset, tim IT dapat berkolaborasi lebih efisien tanpa terbeban
+pengelolaan manual. “IT Monitoring Asset: Solusi Pemantauan Aset IT
+Terintegrasi.” Year : 2026 Sub : Web Dev Work Environment and Tools PHP
+Landing Page View Page MPP IT Assets
+
+======================================================================
+
+HALAMAN 13
+
+HTML MySQL CSS Dulu, monitoring stok unit di PT. MMP & MPP masih
+dilakukan melalui grup WhatsApp dan file Excel yang dibagikan secara
+manual. Dengan hadirnya website ini, seluruh pergerakan unit kini dapat
+dipantau secara realtime, mobile friendly dan terintegrasi hingga
+transaksi. Serta membantu distribusi, sales, audit dan C level
+monitoring real-time tanpa perlu meminta update berulang kali. Selain
+itu, alur data unit, user, dan master model juga dibuat semi-otomatis
+agar proses kerja lebih cepat, rapi, dan efisien “TrackUnit: Membangun
+Sistem Monitoring Stok yang Lebih Cepat, Real-Time, dan Terintegrasi”
+Year : 2026 Sub : Web Dev Work Environment and Tools PHP Login Page View
+Page Summary Page Audit Export Page
+
+======================================================================
+
+HALAMAN 14
+
+HTML MySQL CSS Dulu, pegawai harus membuka berbagai portal yang berbeda
+untuk mengakses berbagai layanan internal, seperti email, WA, dan sistem
+lainnya. Dengan hadirnya EOFFICE, semua akses tersebut kini terintegrasi
+dalam satu tampilan yang mudah digunakan. Tak perlu lagi membuka banyak
+portal, cukup satu website untuk memenuhi segala kebutuhan kerja.
+EOFFICE hadir untuk menyederhanakan proses kerja dan meningkatkan
+efisiensi bagi seluruh pegawai, kapan saja dan di mana saja. “EOFFICE:
+Solusi Cerdas untuk Pegawai dengan Akses Mudah, Desain Menarik, dan
+Kinerja Optimal di Mana Saja” Year : 2025 Sub : Web Dev Work Environment
+and Tools PHP Login Page View Page Report Page Process Page
+
+======================================================================
+
+HALAMAN 15
+
+Google Cloud Looker dbt Proyek ini bertujuan menyusun dan menganalisis
+data transaksi pelanggan Warmindo menggunakan data terbuka dari Ngulik
+Data. Dengan 500 baris dan 12 kolom, data mencakup periode
+Januari-Agustus 2022, mencatat transaksi per hari. Proses arsitektur
+data melalui Fivetran dan DBT, menghasilkan data warehouse dan data mart
+di BigQuery. Hasilnya divisualisasikan menggunakan Looker. Berikut link
+dataset : https://lnkd.in/gXY6AwzZ link IG ngulik.data :
+https://lnkd.in/gRVY2ahG Tren Transaksi Warmindo : Menganalisis
+Pencapaian dan Perkembangan Bisnis Link: github repository Year : 2024
+Sub : Data Engineer Work Environment and Tools Fivetran
+
+======================================================================
+
+HALAMAN 16
+
+Python Mage.ai Orchestrator Google Cloud Looker Terrafrom Consumption vs
+Production of Indonesian fisheries in 2019-2022 This project aims to
+develop a path to extract, transform and load data to facilitate the
+creation of interactive dashboards. The aim is to visualize fisheries
+consumption/production trends in Indonesia and analyze these trends over
+time, as well as imports and exports of fisheries in Indonesia. This
+project uses data provided by the Ministry of Fisheries and Maritime
+Affairs on the [official open data portal]
+(https://statistik.kkp.go.id/home.php), including the data that will be
+the material for this project. Link: github repository Work Environment
+and Tools Year : 2024 Sub : Data Engineer Docker dbt
+
+======================================================================
+
+HALAMAN 17
+
+Python PDF File Jupyter Notebook Tableau TINGGINYA KELUHAN GIGI DAN
+MULUT DI JAWA BARA﻿T Rendahnya kesadaran tentang pentingnya merawat gigi
+di usia dini di Jawa Barat memerlukan upaya serius. Kerjasama antara
+pemerintah, swasta, dan organisasi profesi diperlukan untuk meningkatkan
+akses dan kualitas layanan kesehatan gigi. Pelatihan tenaga kesehatan
+dan program edukasi yang efektif juga menjadi kunci dalam mencegah
+penyakit gigi pada anak- anak. Upaya bersama diharapkan dapat
+menciptakan generasi muda yang sehat dan berkualitas. Link: Presentation
+Slides, github repository Work Environment and Tools Year : 2024 Sub :
+Data Analyst
+
+======================================================================
+
+HALAMAN 18
+
+SQL Programming Database SQL Challenge : Menganalisa cabang Februari
+2021 Perusahaan D adalah perusahaan yang bergerak di bidang transportasi
+pengantaran barang dan makanan, kami memiliki ratusan store serta ribuan
+driver di seluruh indonesia. Kami bertekad untuk menyediakan layanan
+berkualitas tinggi dengan harga yang terjangkau, guna memenuhi kebutuhan
+para konsumen di Indonesia. Link: Presentation Slides Work Environment
+and Tools Database Optimization : CTE, Windows Function, Indexing Year :
+2024 Sub : Data Analyst
+
+======================================================================
+
+HALAMAN 19
+
+Link: Presentation Slides Work Environment and Tools Antisipasi
+Perubahan Pasar: Fokus ke Mana untuk Kesuksesan Bisnis Perusahaan A
+adalah perusahaan yang memiliki 500 cabang tersebar di seluruh
+Indonesia, bergerak di bidang penjualan buah, sayuran, makanan, dan
+minuman. Kami bertekad untuk menyediakan produk berkualitas tinggi
+dengan harga yang terjangkau, guna memenuhi kebutuhan para konsumen di
+Indonesia. SQL Programming Database Database Optimization : CTE, Windows
+Function, Indexing LINKR Data Manipulation Year : 2024 Sub : Data
+Analyst
+
+======================================================================
+
+HALAMAN 20
+
+Python Jupyter Notebook Anaconda Looker Studio Google Collab Menggali
+Penyebab Tersembunyi: Meningkatkan Pengelolaan Kredit dengan Menyoroti
+Tren Pembayaran Tertunda Perusahaan finansial ini memiliki fokus utama
+pada penyediaan layanan perbankan digital dan produk asuransi. Meskipun
+telah mencapai pertumbuhan yang signifikan, perusahaan menghadapi
+tantangan customer churn yang dapat disebabkan oleh berbagai faktor,
+termasuk persaingan yang intens dan kebutuhan pelanggan yang terus
+berkembang. Pada tahun ini, kami mencatat peningkatan yang signifikan
+dalam pemutusan hubungan dengan beberapa segmen customer tertentu
+(churn). Work Environment and Tools Python Libraries : Numpy, Pandas,
+Matplotlib, Seaborn, Scikit Learn Link: Presentation Slides , Github
+Repository Year : 2024 Sub : Data Engineer
+
+======================================================================
+
+HALAMAN 21
+
+Python Jupyter Notebook Anaconda Seaborn Vizualization Google Collab
+Tingkatkan Akurasi Prediksi Risiko Kredit dan Kurangi Kredit Bermasalah:
+Proyek Pemodelan Prediktif untuk Perusahaan Pemberi Pinjaman Perusahaan
+pemberi pinjaman berupaya memprediksi risiko kredit pelanggan dengan
+mempertimbangkan riwayat kredit, kondisi keuangan, dan data pribadi.
+Komunikasi dengan tim manajemen, risiko, dan keuangan penting untuk
+memahami perspektif dan meningkatkan keputusan kredit. Keberhasilan
+proyek diukur dari akurasi prediksi risiko dan pengurangan risiko kredit
+tidak terbayar. Work Environment and Tools Python Libraries : Numpy,
+Pandas, Matplotlib, Seaborn, Scikit Learn Link: Presentation Slides ,
+Github Repository Matchine Learning Libraries : Scikit Learn, imblearn
+Year : 2024 Sub : Data Scientist
+
+======================================================================
+
+HALAMAN 22
+
+Python Jupyter Notebook Anaconda Seaborn Vizualization Mengapa Harga
+Jual Semakin Tak Konsisten? Apakah Ini Penyebab Minat Pembeli Menurun?
+Lamudi.com merupakan platform daring yang menyediakan informasi properti
+untuk penjualan, termasuk rumah, tanah, dan apartemen. Sebagai
+marketplace properti, Lamudi memfasilitasi interaksi antara calon
+pembeli dan penjual, serta menyajikan data dan gambar yang membantu
+pengguna membuat keputusan berbasis informasi. Permasalahan Utama:
+Tingkat persaingan tinggi dan peningkatan keheterogenan data Work
+Environment and Tools Python Libraries : Numpy, Pandas, Matplotlib,
+Seaborn, Scikit Learn Link: Presentation Slides , Github Repository
+Matchine Learning Libraries : Scikit Learn, Selenium Automation Year :
+2024 Sub : Data Analyst
+
+======================================================================
+
+HALAMAN 23
+
+Unveiling Kopi Ratu : Analyzing Daily Sales Trends, Product Ratings, and
+Delivery Service Performance for Kopi Ratu Kopi Ratu, a small coffee
+company operating nationwide, aims to track daily sales and product
+trends. They seek to summarize daily sales performance for each coffee
+product and evaluate customer satisfaction through purchase ratings.
+Additionally, they aim to assess delivery service performance and
+identify sales representatives. These insights will inform inventory
+management, product development, and sales strategies, enhancing overall
+business performance and customer experience. Work Environment and Tools
+Link: Dashboard Year : 2023 Sub : Data Analyst Bigquery Looker Studio
+Spreadsheet
+
+======================================================================
+
+HALAMAN 24
+
+Unlocking Viewer Engagement: Insights into Web-Based Video Consumption
+Trends Users exhibit high enthusiasm for web-based video content
+consumption, driven by the popularity of TV streaming services like
+RCTI, which garnered 936 thousand minutes of viewing time. TVStream and
+Entertainment categories are particularly favored. SCTV holds the
+longest viewing duration at 5 million minutes, with non-TV programs like
+Episode 01 Mae amassing 700 thousand minutes. Only 16.2% of viewers
+complete their sessions, with a mere 2.2% as premium subscribers. The
+most-watched title is TVTRANS. These insights underscore the demand for
+web-based video content, urging tailored strategies in content creation,
+marketing, and subscription models for heightened user engagement. Work
+Environment and Tools Link: Dashboard Year : 2023 Sub : Data Analyst
+Bigquery Looker Studio Google Colab API
+
+======================================================================
+
+HALAMAN 25
+
+Pyspark Airflow Kafka Looker Studio Comprehensive Data Pipeline for Bank
+Marketing Campaign Subscriptions A certain banking institution on
+Portugal, conducted a campaigns in order to offer a their client a term
+deposit. Campaign are conducted mainly based on Telemarketing method
+such as direct phone calls while offering their client. If after all
+that effort the client agreed to place deposit it will result on target
+variable (y) marked ‘yes’, otherwise ‘no’. The bank-side wanted to know
+what kind of feature or status that make the offer more successfull in
+order to be more cost and time efficient, so they created this dataset
+in order to analyze them about historical condition of their client such
+as job, marital status, loan, etc and whether they agreed to place
+deposit. Work Environment and Tools Python Libraries : Numpy, Pandas
+Link: Presentation Slides , Github Repository Apache Libraries :
+pyspark, airflow, google.cloud Google Cloud Platform dbt Year : 2023 Sub
+: Data Engineer
+
+======================================================================
+
+HALAMAN 26
+
+GEPHI Twitter API Google Collab Python Unveiling the Dynamics of
+Recession Discourse on Twitter: Insights from Social Network Analysis
+Utilizing social network analysis on Twitter with the keyword “recession
+2023” from October 17 to October 19, 2022, aims to gain insights into
+various aspects of the discourse surrounding the anticipated recession.
+The analysis seeks to identify key influencers within the network,
+individuals who frequently engage in retweeting, those with the
+strongest network connections, and individuals who rapidly disseminate
+information related to the impending recession. By examining these
+dynamics, stakeholders can better understand the flow of information,
+influential voices shaping discussions, and the overall sentiment
+surrounding the topic. This understanding can inform decision-making
+processes, such as crafting targeted messaging, identifying potential
+partnerships, or developing strategies to address concerns related to
+the recession. Work Environment and Tools Link: Report result Year :
+2023 Sub : Data Analyst
+
+======================================================================
+
+HALAMAN 27
+
+SSMS Power BI Optimizing Supermarket Sales: Insights and Strategies for
+Target Achievement The data pertains to a supermarket selling various
+food and beverage items, managed by supervisors overseeing multiple
+salespersons. The focus is on tracking sales performance, achieving
+targets, monitoring orders, identifying top-selling products and
+categories, assessing individual salespersons’ performance, and
+establishing a ranking system. A dashboard interface facilitates
+visualization of sales metrics for informed decision-making on inventory
+management, marketing strategies, and personnel evaluations to optimize
+overall sales performance. Work Environment and Tools Link: Github
+Repository Year : 2022 Sub : Data Analyst
+
+======================================================================
+
+HALAMAN 28
+
+KNIME Power BI Revitalizing Unit Entry: Targeted Strategies for Dealer
+Success in Motorcycle Servicing In September 2022, there was a decline
+in Unit Entry (UE) at the dealership. To address this, User Technical
+Service Development aims to boost UE based on the company’s database.
+Additionally, they seek to identify dealers who haven’t met their UE
+targets to ensure they achieve monthly targets in the following months.
+UE refers to data on consumers who have serviced their motorcycles at
+the dealership. Suggests : 1.Profiling Consumer Segments: Analyzing data
+from the previous month to segment consumers based on various factors
+such as demographics, purchase history, and service preferences.
+2.Implementing Follow-Up (FU) Actions: Developing targeted follow-up
+actions tailored to each consumer segment identified. These actions may
+include personalized marketing campaigns, special offers, or service
+reminders. 3.Monitoring Follow-Up: Continuously monitoring the
+effectiveness of FU actions implemented for each consumer segment. This
+involves tracking UE performance post-FU to assess improvements and
+refine strategies accordingly. Work Environment and Tools Link: Github
+Repository Year : 2022 Sub : Data Analyst SSMS
+
+======================================================================
+
+HALAMAN 29
+
+API Insights into Indonesia’s COVID-19 Landscape: Tracking Trends and
+Targeting Interventions The business understanding revolves around
+monitoring the COVID-19 situation in Indonesia comprehensively by
+tracking new cases, recoveries, and deaths in all provinces through an
+Application Programming Interface (API) integrated with Power BI. The
+objective is to provide stakeholders with real-time insights into the
+spread and impact of the virus across the country, enabling informed
+decision-making for public health interventions, resource allocation,
+and policy adjustments. This data-driven approach facilitates proactive
+measures to mitigate the spread of COVID-19, ensure efficient healthcare
+delivery, and safeguard public health and safety. Insights: 1.Geographic
+Spread: Analyzing COVID-19 data across provinces reveals regional
+disparities in infection rates, enabling targeted intervention
+strategies. 2.Trend Analysis: Tracking the trend of new cases,
+recoveries, and deaths over time provides insights into the
+effectiveness of public health measures and informs future response
+strategies. Work Environment and Tools Link: Github Repository Year :
+2021 Sub : Data Analyst Power BI

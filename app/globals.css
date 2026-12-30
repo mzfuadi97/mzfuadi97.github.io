@@ -1,0 +1,362 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 10% 3.9%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground; }
+}
+
+@layer utilities {
+  .pause:hover .marquee-track { animation-play-state: paused; }
+}
+
+.hero-name {
+  --p: 0;
+  --size: min(16.5vw, 10.5rem);
+  display: grid;
+  color: hsl(var(--foreground));
+}
+
+.hero-line {
+  display: flex;
+  align-items: flex-end;
+  width: max-content;
+  font-size: var(--size);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  transition: color 0.45s ease;
+}
+
+/* Saat scroll kedua baris bergeser ke arah berlawanan */
+.hero-line-first { transform: translateX(calc(var(--p) * -18vw)); }
+.hero-line-last { transform: translateX(calc(var(--p) * 18vw)); }
+
+.hero-side { margin-top: 1.5rem; }
+
+@media (min-width: 900px) {
+  .hero-name {
+    grid-template-columns: max-content minmax(0, 1fr);
+    column-gap: 4rem;
+    align-items: start;
+  }
+  .hero-line-first { grid-column: 1 / -1; }
+  /* Intro ikut bergeser bersama "Zaki" supaya tidak bertabrakan */
+  .hero-line-last,
+  .hero-side { transform: translateX(calc(var(--p) * 10vw)); }
+}
+
+.hero-rise {
+  animation: hero-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes hero-rise {
+  from { opacity: 0; transform: translateY(14px); }
+}
+
+.hero-name .ci {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(0.35em);
+  animation: ci-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: calc(var(--i) * 45ms);
+  transition: color 0.45s ease;
+}
+
+.hero-name .ci-i {
+  position: relative;
+  width: 0.3em;
+  height: 1.05em;
+}
+
+.hero-name .ci-stem {
+  position: absolute;
+  left: 50%;
+  bottom: 0.123em; /* sejajar garis dasar huruf */
+  width: 0.15em;
+  height: 0.55em;
+  transform: translateX(-50%);
+  border-radius: 2px;
+  background: currentColor;
+  transition: background 0.45s ease;
+}
+
+.hero-name .ci-dot {
+  position: absolute;
+  left: 50%;
+  top: -0.01em;
+  width: 0.3em;
+  height: 0.3em;
+  transform: translateX(-50%);
+  padding: 0;
+  cursor: pointer;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  transition: border-color 0.45s ease, box-shadow 0.45s ease, transform 0.45s ease;
+}
+
+.hero-name .ci-dot img { display: block; width: 100%; height: 100%; }
+
+/* Area sentuh lebih besar daripada avatar, penting di HP */
+.hero-name .ci-dot::after {
+  content: "";
+  position: absolute;
+  inset: -14px;
+}
+
+.hero-name .ci-dot:hover { transform: translateX(-50%) scale(1.15); }
+.hero-name .ci-dot:focus-visible { outline: 3px solid hsl(var(--foreground)); outline-offset: 3px; }
+
+.photo-dialog {
+  margin: auto;
+  padding: 0;
+  width: min(calc(100vw - 2rem), 28rem);
+  overflow: hidden;
+  border: 0;
+  border-radius: 1rem;
+  background: transparent;
+}
+
+.photo-dialog[open] { animation: hero-rise 0.3s cubic-bezier(0.22, 1, 0.36, 1); }
+.photo-dialog::backdrop { background: rgb(0 0 0 / 0.75); }
+.photo-dialog img { display: block; width: 100%; height: auto; }
+
+.photo-dialog button {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 9999px;
+  background: #0a0a0a;
+  color: #fff;
+}
+
+
+.hero-name.scrolled .hero-line {
+  color: #facc15;
+}
+
+.hero-name.scrolled .ci-dot {
+  border-color: #facc15;
+  box-shadow: 0 0 14px rgba(250, 204, 21, 0.65);
+  transform: translateX(-50%) scale(1.08);
+}
+
+@keyframes ci-in {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Pipeline karier. Tiap peran mendapat giliran 3 detik (--step):
+   1,8 detik titik berjalan ke ikon, lalu 1,2 detik garis tepi berputar penuh.
+   Satu putaran 13 detik = 4 giliran + jeda 1 detik. */
+.pipe-line {
+  position: absolute;
+  left: 23px;
+  top: 24px;
+  width: 2px;
+  height: calc(100% + 2.5rem); /* sampai ikon berikutnya, termasuk gap-10 */
+  background: hsl(var(--border));
+}
+
+.pipe-line-start { display: none; }
+
+.pipe-dot {
+  position: absolute;
+  left: -4px;
+  top: 0;
+  width: 10px;
+  height: 10px;
+  margin-top: -5px;
+  border-radius: 9999px;
+  background: #ffc400;
+  opacity: 0;
+  animation: pipe-down 13s linear calc(var(--step) * 3s) infinite;
+}
+
+.pipe-ring {
+  position: absolute;
+  inset: -7px;
+  width: 60px;
+  height: 60px;
+  opacity: 0;
+  animation: pipe-ring 13s linear calc(var(--step) * 3s + 1.8s) infinite;
+}
+
+.pipe-ring rect {
+  stroke: #ffc400;
+  stroke-width: 3;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: pipe-trace 13s linear calc(var(--step) * 3s + 1.8s) infinite;
+}
+
+@media (min-width: 1024px) {
+  .pipe-line {
+    left: 50%;
+    top: 23px;
+    width: calc(100% + 2rem); /* ke tengah kolom berikutnya, termasuk gap-8 */
+    height: 2px;
+  }
+  .pipe-line-start {
+    display: block;
+    left: 0;
+    width: 50%;
+  }
+  .pipe-dot {
+    left: 0;
+    top: -4px;
+    margin: 0 0 0 -5px;
+    animation-name: pipe-right;
+  }
+}
+
+@keyframes pipe-right {
+  0% { left: 0; opacity: 1; }
+  13.84% { left: 100%; opacity: 1; }
+  13.85%, 100% { left: 100%; opacity: 0; }
+}
+
+@keyframes pipe-down {
+  0% { top: 0; opacity: 1; }
+  13.84% { top: 100%; opacity: 1; }
+  13.85%, 100% { top: 100%; opacity: 0; }
+}
+
+@keyframes pipe-trace {
+  0% { stroke-dashoffset: 1; }
+  9.23%, 100% { stroke-dashoffset: 0; }
+}
+
+@keyframes pipe-ring {
+  0%, 12% { opacity: 1; }
+  16%, 100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .pipe-dot,
+  .pipe-ring,
+  .pipe-ring rect {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Logo: "JEKDEV." di posisi atas, menyusut menjadi "J." saat scroll.
+   Ukuran mengikuti rasio file logo-jekdev.png (tinggi huruf = --h). */
+.logo {
+  --h: 24px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.logo-letters {
+  width: calc(var(--h) * 4.77);
+  height: var(--h);
+  background: hsl(var(--foreground));
+  -webkit-mask: url("/images/logo-jekdev.png") left center / auto 100% no-repeat;
+  mask: url("/images/logo-jekdev.png") left center / auto 100% no-repeat;
+  transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.logo-dot {
+  width: calc(var(--h) * 0.27);
+  height: calc(var(--h) * 0.27);
+  margin-left: calc(var(--h) * -0.04);
+  border-radius: 9999px;
+  background: #ffc400;
+  transition: margin-left 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.logo-compact .logo-letters {
+  width: calc(var(--h) * 0.78);
+}
+
+.logo-compact .logo-dot {
+  margin-left: calc(var(--h) * 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-letters,
+  .logo-dot {
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-line,
+  .hero-side { transform: none; }
+  .hero-rise,
+  .hero-name .ci { animation: none; opacity: 1; transform: none; }
+}
+
+/* Carousel mitra: logo memudar di kedua tepi */
+.partners-carousel {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+}
+
+/* Garis tepi terang di luar logo agar teks hitam terbaca di tema gelap; warna logo tidak diubah */
+.dark .logo-outline {
+  filter: drop-shadow(1px 0 0 #e5e5e5) drop-shadow(-1px 0 0 #e5e5e5) drop-shadow(0 1px 0 #e5e5e5) drop-shadow(0 -1px 0 #e5e5e5);
+}
+
+/* Tanpa animasi, carousel tetap bisa digeser manual */
+@media (prefers-reduced-motion: reduce) {
+  .partners-carousel > div { overflow-x: auto; }
+  .partners-carousel .marquee-track[aria-hidden="true"] { display: none; }
+}
