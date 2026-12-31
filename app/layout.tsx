@@ -12,6 +12,9 @@ const font = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-sans" });
 export const metadata: Metadata = {
   title: `${site.name} | Portfolio`,
   description: `${site.name} portfolio - ${site.tagline}`,
+  icons: {
+    icon: "/favicon.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
