@@ -8,7 +8,7 @@ const icons = { code: Code2, database: Database, map: Map, rocket: Rocket } as c
 
 export function ExperiencePipeline() {
   return (
-    <div>
+    <div className="rounded-2xl border border-border bg-card p-5 sm:p-6">
       <ol className="isolate grid gap-10 lg:grid-cols-4 lg:gap-8">
         {careerSteps.map((step, i) => {
           const Icon = icons[step.icon];

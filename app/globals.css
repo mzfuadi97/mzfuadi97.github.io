@@ -360,3 +360,10 @@
   .partners-carousel > div { overflow-x: auto; }
   .partners-carousel .marquee-track[aria-hidden="true"] { display: none; }
 }
+
+/* Dasar pekat untuk judul, agar garis scroll lewat di belakangnya tanpa menembus tulisan */
+.line-clear {
+  width: fit-content;
+  border-radius: 1rem;
+  background: hsl(var(--background));
+}

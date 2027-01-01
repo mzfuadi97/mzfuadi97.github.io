@@ -6,9 +6,9 @@ export const site = {
   tagline:
     "4 years of experience turning data, reporting, and internal systems into faster, clearer business decisions.",
   email: "mzfuadi@gmail.com",
-  github: "https://mzfuadi97.github.io",
-  linkedin: "https://www.linkedin.com/in/mzfuadi97/",
-  x: "https://www.linkedin.com/in/mzfuadi97/",
+  github: "https://github.com/mzfuadi97",
+  // Membuka jendela pesan LinkedIn ke akun ini
+  linkedin: "https://www.linkedin.com/messaging/compose/?recipient=mzfuadi97",
   cv: "https://bit.ly/Portofolio-Zaki-v2",
 };
 

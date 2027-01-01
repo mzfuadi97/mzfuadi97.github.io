@@ -4,6 +4,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
+import { ScrollPath } from "@/components/scroll-path";
 import { LanguageProvider } from "@/lib/i18n";
 import { site } from "@/lib/data";
 
@@ -24,8 +25,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <LanguageProvider>
             <Navbar />
-            <main>{children}</main>
-            <Footer />
+            <ScrollPath>
+              <main>{children}</main>
+              <Footer />
+            </ScrollPath>
           </LanguageProvider>
         </ThemeProvider>
       </body>
