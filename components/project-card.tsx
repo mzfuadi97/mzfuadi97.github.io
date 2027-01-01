@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ExternalLink, Github } from "lucide-react";
+import { Github, Globe } from "lucide-react";
 import type { Project } from "@/lib/data";
 import { T, useLang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
@@ -44,15 +44,27 @@ export function ProjectCard({ project, compact = false }: { project: Project; co
           )}
         </div>
         {(project.demo || project.code) && (
-          <div className="mt-auto flex gap-3 pt-2">
+          <div className="mt-auto flex flex-wrap items-center gap-2 pt-2">
             {project.demo && (
-              <a href={project.demo} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-sm font-medium hover:underline">
-                <T id="Lihat Demo" en="Live Demo" /> <ExternalLink className="h-3.5 w-3.5" />
+              <a
+                href={project.demo}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-1.5 text-xs font-semibold text-primary-foreground transition-opacity hover:opacity-90"
+              >
+                <Globe className="h-3.5 w-3.5" aria-hidden="true" />
+                <T id="Website" en="Website" />
               </a>
             )}
             {project.code && (
-              <a href={project.code} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-sm font-medium text-muted-foreground hover:underline">
-                <T id="Lihat Kode" en="View Code" /> <Github className="h-3.5 w-3.5" />
+              <a
+                href={project.code}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 text-xs font-semibold transition-colors hover:bg-secondary"
+              >
+                <Github className="h-3.5 w-3.5" aria-hidden="true" />
+                <T id="GitHub" en="GitHub" />
               </a>
             )}
           </div>

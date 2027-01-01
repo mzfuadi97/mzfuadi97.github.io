@@ -152,6 +152,7 @@ export const projects: Project[] = [
       { id: "Peringatan ulasan negatif dan halaman validasi sentimen", en: "Negative-review alerts and sentiment validation page" },
     ],
     tech: ["Python", "Flask", "Playwright", "MariaDB", "LLM API"],
+    demo: "https://darling-empanada-231c94.netlify.app/",
     image: "/projects/google-maps-review-monitoring.webp",
   },
   {
@@ -165,6 +166,7 @@ export const projects: Project[] = [
       { id: "Menemukan nilai ekspor 2025 US$24,48 miliar, turun 19,7% YoY karena harga per ton menurun", en: "Found 2025 export value US$24.48B, down 19.7% YoY on lower price/ton" },
     ],
     tech: ["Power BI", "DAX", "UN Comtrade API"],
+    code: "https://github.com/mzfuadi97/halotech_coal_pbi",
     image: "/projects/indonesia-coal-export-dashboard.webp",
   },
   {
@@ -178,6 +180,7 @@ export const projects: Project[] = [
       { id: "Competition Index dari irisan kualifikasi, kuota alternatif, dan kelangkaan formasi", en: "Competition Index from qualification overlap, alternative quota, and scarcity" },
     ],
     tech: ["Python", "Flask", "Tailwind", "Apify", "OCR"],
+    demo: "https://infocpns.onrender.com/",
     image: "/projects/cpns-2026-formation-mapping.webp",
   },
   {
@@ -191,6 +194,7 @@ export const projects: Project[] = [
       { id: "Integrasi Prometheus-Grafana untuk memantau performa model", en: "Prometheus-Grafana integration for model performance monitoring" },
     ],
     tech: ["Python", "Airflow", "Docker", "Grafana", "Streamlit"],
+    demo: "https://ekonomi-kalimantan-publik.pages.dev/",
     image: "/projects/kalsel-pdrb-forecasting.webp",
   },
   {

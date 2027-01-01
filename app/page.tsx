@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Marquee } from "@/components/marquee";
 import { ProjectCard } from "@/components/project-card";
 import { ExperiencePipeline } from "@/components/experience-pipeline";
@@ -8,7 +8,7 @@ import { About } from "@/components/about";
 import { Hero } from "@/components/hero";
 import { T, type Text } from "@/lib/i18n";
 import { Period } from "@/components/period";
-import { education, projects } from "@/lib/data";
+import { education, projects, site } from "@/lib/data";
 
 function SectionHeading({ eyebrow, title, text }: { eyebrow: Text; title: Text; text?: Text }) {
   return (
@@ -63,9 +63,19 @@ export default function Home() {
             <p className="mb-2 text-sm font-medium uppercase tracking-[0.18em] text-muted-foreground"><T id="Karya" en="Work" /></p>
             <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl"><T id="Proyek Terbaru" en="Latest Projects" /></h2>
           </div>
-          <Link href="/projects" className="line-clear -mx-3 inline-flex shrink-0 items-center gap-1 px-3 py-2 text-sm font-medium hover:underline">
-            <T id="Semua proyek" en="All projects" /> <ArrowRight className="h-4 w-4" />
-          </Link>
+          <div className="flex shrink-0 items-center gap-2">
+            <Link href="/projects" className="line-clear -mx-3 inline-flex shrink-0 items-center gap-1 px-3 py-2 text-sm font-medium hover:underline">
+              <T id="Semua proyek" en="All projects" /> <ArrowRight className="h-4 w-4" />
+            </Link>
+            <a
+              href={site.portfolio}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[#ffc400] px-4 py-2 text-sm font-semibold text-neutral-950 transition-colors hover:bg-[#ffd23d]"
+            >
+              <T id="Portofolio" en="Portfolio" /> <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+          </div>
         </div>
         <div data-line="right" className="grid gap-6 md:grid-cols-6">
           {latestProjects.map((p, i) => (
