@@ -9,7 +9,8 @@ export const site = {
   github: "https://github.com/mzfuadi97",
   // Membuka jendela pesan LinkedIn ke akun ini
   linkedin: "https://www.linkedin.com/messaging/compose/?recipient=mzfuadi97",
-  cv: "https://bit.ly/Portofolio-Zaki-v2",
+  portfolio: "https://bit.ly/Portofolio-Zaki-v2",
+  cv: "/Muhammad-Zaki-Fuadi-CV.pdf",
 };
 
 // Teks di antara **...** tampil dengan highlight kuning

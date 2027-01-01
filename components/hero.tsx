@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, FileDown } from "lucide-react";
 import { HeroName } from "@/components/hero-name";
 import { T, useLang } from "@/lib/i18n";
 import { site, services } from "@/lib/data";
@@ -34,6 +34,15 @@ export function Hero() {
               className="inline-flex items-center gap-2 rounded-full bg-[#ffc400] px-5 py-2.5 text-sm font-semibold text-neutral-950 transition-colors hover:bg-[#ffd23d]"
             >
               <T id="Mulai proyek" en="Start a project" /> <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+            <a
+              href={site.cv}
+              download
+              aria-label={t({ id: "Unduh CV (PDF)", en: "Download CV (PDF)" })}
+              title={t({ id: "Unduh CV", en: "Download CV" })}
+              className="-ml-3 grid h-10 w-10 shrink-0 place-items-center rounded-full border border-border transition-colors hover:border-[#ffc400] hover:bg-[#ffc400] hover:text-neutral-950"
+            >
+              <FileDown className="h-5 w-5" aria-hidden="true" />
             </a>
             <Link
               href="/projects"
